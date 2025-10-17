@@ -1,0 +1,40 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.classpath
+.project
+.settings/
+
+# Build tools
+.gradle/
+build/
+out/
+
+# Logs / temp
+*.log
+*.tmp
+*.bak
+*.swp
+.DS_Store
+
+# OS files
+Thumbs.db
+
+# Other common ignores
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
